@@ -1,7 +1,7 @@
 # DiskCleaner licenses
 
-The license list that DiskCleaner test builds check when they start. DiskCleaner is a Windows disk cleanup tool by
-Raul Lucaciu (Colibri Apps SRL), shared with a few people for testing; its source is private.
+The license list that DiskCleaner checks when it starts. DiskCleaner is a Windows disk cleanup tool by Raul Lucaciu;
+its source is private.
 
 `licenses.json` holds only SHA-256 hashes and dates:
 
