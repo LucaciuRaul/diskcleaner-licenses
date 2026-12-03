@@ -1,6 +1,8 @@
 {
   "app": "DiskCleaner",
   "format": 1,
-  "builds": [],
+  "builds": [
+    { "hash": "be541930837e28c9544ee2e57e805fade68f03ce362cc87fa002b4525af60d9a", "added": "2026-12-03" }
+  ],
   "pcs": []
 }
